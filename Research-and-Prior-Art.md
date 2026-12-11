@@ -1,7 +1,7 @@
 ---
 name: Human Interface Computing — Research & Prior Art
 type: reference-design
-version: "0.1.0"
+version: "0.1.1"
 purpose: Curated research into humane, malleable, expressive and AI-assisted computing.
 use_when: Exploring prior art for human-computer interaction, software environments and tools for thought.
 ---
@@ -13,6 +13,13 @@ use_when: Exploring prior art for human-computer interaction, software environme
 A living research collection about how people interact with computers, express ideas, discover functionality and shape their own tools. Many seemingly new ideas have substantial histories. The goal is to understand those histories, learn from working systems and their limitations, and discover opportunities rather than assume everything needs to be reinvented.
 
 This collection is curated and summarized with AI in collaboration with the user. It is a starting point for independent exploration, including with another AI. Original sources remain authoritative. Descriptions below are preliminary research notes, not a completed literature review; links and current availability have not all been independently checked.
+
+## Intelligence augmentation and human–computer collaboration
+
+- Douglas C. Engelbart, [Augmenting Human Intellect: A Conceptual Framework](https://www.dougengelbart.org/content/view/138/) (October 1962): foundational research on the integrated human-plus-augmentation system, including artifacts, language, methodology and training (II-A). Section II-C-5, especially Flexibility in the Executive Role, discusses flexible representation, trials and branches; Section IV recommends using early improvements to enable further improvements. Study how these ideas inform interactive tools, nonlinear thought and user-directed AI.
+- [Clief Notes](https://www.skool.com/cliefnotes/about): contemporary practitioner community describing file-based AI environments, reusable prompts and computing fundamentals. Investigate concrete examples of model-independent workflows alongside ICM Architect; the public description was reviewed, not the lessons or effectiveness claims.
+
+Research question: Does improving representations, methods and interaction enable better human comprehension and decisions at the same model capability? Compare task outcomes, recovery, learning effort and user control, not just automated throughput. These are research leads, not adopted requirements.
 
 ## Humane interaction and interface design
 
