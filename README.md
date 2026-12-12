@@ -2,6 +2,11 @@
 
 A living research collection on humane, malleable, expressive, and AI-assisted computing: how people understand, explore, shape, and inhabit their tools.
 
+**Research focus:** Direct manipulation, discoverable interaction, tools for thought, malleable systems and contextual assistance.
+
+**Start here:** Read the research and prior-art collection below. It is a living research reference, rather than a finished application or independently verified academic study.
+
+
 ## Research
 
 **[Research & Prior Art](Research-and-Prior-Art.md)** is the canonical research document, originally developed as *Reinventing the Wheel* in Meta-Modules.
