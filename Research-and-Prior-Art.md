@@ -1,7 +1,7 @@
 ---
 name: Human Interface Computing — Research & Prior Art
 type: reference-design
-version: "0.1.1"
+version: "0.2.0"
 purpose: Curated research into humane, malleable, expressive and AI-assisted computing.
 use_when: Exploring prior art for human-computer interaction, software environments and tools for thought.
 ---
@@ -58,9 +58,33 @@ Research question: Does improving representations, methods and interaction enabl
 - Mixed-initiative interaction, just-in-time learning, cognitive apprenticeship, unknown unknowns, privacy/security by design: research leads for surfacing relevant considerations without requiring users to ask.
 - [Contextual Discovery and Consideration Architecture](https://github.com/KRMRGold/Meta-Modules/blob/main/modules/contextual-discovery-and-consideration.md): project-derived proposal, not independent prior art.
 
-## Learning through play, spatial context and history
+## Video games as prior art for human-interface computing
 
-Study well-designed video games as interaction models: discovery through use, immediate feedback, reversible experimentation, consistent mechanics, spatial awareness and agency. This is not gamification or engagement optimization.
+Video games as a field are established examples of interactive computer environments. Study the ways well-designed games teach through participation, use coherent rules and controls, make state visible through immediate feedback, preserve spatial context and give people room to experiment, choose different paths and recover from mistakes where appropriate. Game interfaces, sandboxes, editors, settings and level design offer practical precedents for discoverability, direct manipulation, agency and progressive introduction of complexity in general-purpose software. Investigate how these patterns transfer to tools for thought and productive applications, while preserving the user's goals rather than optimizing engagement. Not every game implements these principles well.
+
+### Game design documentation as a design method
+
+- Stone Librande, [*One-Page Designs* (GDC 2010), video](https://www.gamedeveloper.com/design/video-one-page-designs), [speaker's original slide deck](https://stonetronix.com/gdc-2010/), and [the specific design-bible slide, page 4 of the PDF](https://minh.la/wp-content/uploads/2020/08/One-Page-Designs.pdf#page=4). The linked slide matches the screenshot supplied by the user. It outlines typical categories of a game specification; the broader talk contrasts large documents with compact visual explanations of system relationships. Study both the coverage checklist and the one-page approach rather than treating a large design document as necessary for every project.
+- The [GDC 2009 Game Design Workshop handout](https://media.gdcvault.com/gdc09/slides/Handout.pdf) introduces the mechanics–dynamics–aesthetics framework: connect designed rules to emergent behavior and the player's resulting experience. This also provides a useful hypothesis for analyzing software interaction.
+
+### Adaptable design-document template (game or software)
+
+Use the following questions as an original working outline inspired by the referenced talk. Answer relevant questions, explicitly mark inapplicable ones, and include concrete examples, diagrams or mockups where they clarify relationships. Start with the smallest useful specification.
+
+| Design area | Game questions | Equivalent software questions |
+|---|---|---|
+| Behavior and mechanics | What does the player repeatedly do? What are the rules, entities, interactions, state, simulation, AI or multiplayer behavior where applicable? | What can the user accomplish? What are the core objects, actions, rules, state transitions, automation and collaboration requirements? |
+| Interaction and interface | How does the player navigate, control and understand the game? What screens, prompts, inputs and feedback are needed? | What are the user journeys, navigation, layouts, controls, accessibility, errors and recovery behavior? |
+| Visual expression | How should the world feel? What visual assets, animations and effects support the experience? | What visual identity, reusable components, assets, motion and visual hierarchy communicate behavior? |
+| Audio and feedback | What sounds or music convey actions, events, atmosphere or changes in state? | What audio, visual or haptic confirmations, alerts and feedback are appropriate, including a silent option where useful? |
+| Meaning and context | What is the setting, motivation, cast, narrative or dialogue if applicable? | Who uses the tool, why, in what context, and what vocabulary or content makes it understandable? |
+| Progression and structure | How are environments, objectives, challenges and new elements introduced? What maps, flows, or scenarios show their connections? | How do workflows, screens, data, features and onboarding fit together? What dependencies and progressively introduced capabilities need to be described? |
+
+Add cross-cutting acceptance criteria: what must work, how failures are handled, what must be saved or restored, constraints, performance and compatibility where relevant. For each significant decision, identify a representative example and the observation or test that would establish success.
+
+**AI-assisted development hypothesis:** A sufficiently concrete design answers many of the questions needed to create an initial game or software prototype. AI can help elicit missing decisions, turn examples into requirements, generate diagrams and original assets or code where appropriate, and implement and test iterations. A completed outline is a useful implementation brief, not proof of a finished game or functioning application. Preserve human creative direction, verify behavior in actual use and keep the living design synchronized with implementation. Use brief one-page diagrams for individual mechanics and relationships instead of forcing every detail into one oversized document.
+
+## Spatial context and explorable history
 
 Investigate history as an explorable dimension: undo, snapshots, branching, side-by-side revisions, comparison and recombination. Git is one possible history source, not necessarily the architecture. Further leads include Emacs Dired/dired-subtree and Miller columns for contextual navigation.
 
