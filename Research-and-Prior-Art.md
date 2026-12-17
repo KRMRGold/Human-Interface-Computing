@@ -54,8 +54,6 @@ Research question: Does improving representations, methods and interaction enabl
 
 ## Contextual AI and discovery
 
-- [MetaModules](https://github.com/KRMRGold/MetaModules): my modular AI collaboration framework for contextual instruction discovery, user control and verification. A related project and practical exploration, not independent prior art.
-
 - [MCP](https://modelcontextprotocol.io/), skills and [IntelliSense](https://code.visualstudio.com/docs/editing/intellisense): capability and procedure discovery.
 - Mixed-initiative interaction, just-in-time learning, cognitive apprenticeship, unknown unknowns, privacy/security by design: research leads for surfacing relevant considerations without requiring users to ask.
 - [Contextual Discovery and Consideration Architecture](https://github.com/KRMRGold/MetaModules/blob/main/modules/contextual-discovery-and-consideration.md): project-derived proposal, not independent prior art.
