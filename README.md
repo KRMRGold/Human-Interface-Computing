@@ -1,14 +1,8 @@
 # Human Interface Computing
 
-A living research collection on humane, malleable, expressive, and AI-assisted computing: how people understand, explore, shape, and inhabit their tools.
+A living research collection on humane, malleable, expressive, and AI-assisted computing: how people understand, explore, shape, and inhabit their tools. The goal is to learn from existing ideas and working systems rather than reinvent them.
 
-**Research focus:** Direct manipulation, discoverable interaction, tools for thought, malleable systems and contextual assistance.
-
-## Purpose
-
-A research collection about how people interact with computers, express ideas, discover functionality and shape their own tools. Many seemingly new ideas have substantial histories. The goal is to understand those histories, learn from working systems and their limitations, and discover opportunities rather than assume everything needs to be reinvented.
-
-This collection is curated and summarized with AI in collaboration with the user. It is a starting point for independent exploration, including with another AI. Original sources remain authoritative. Descriptions below are preliminary research notes, not a completed literature review; links and current availability have not all been independently checked.
+These AI-assisted notes are a starting point for independent exploration, not a completed literature review. Original sources remain authoritative; not all links and claims have been independently verified.
 
 ## Intelligence augmentation and human–computer collaboration
 
@@ -93,15 +87,9 @@ Investigate history as an explorable dimension: undo, snapshots, branching, side
 - Can AI discover capabilities and relevant considerations while preserving consent, inspectability and user control?
 - Can software be functional and aesthetically coherent without hiding its purpose behind novelty or complexity?
 
-## Research method
+## Related projects
 
-For each reference, progressively record the original source, date, problem, central ideas, concrete demonstrations or working examples, strengths, limitations, criticisms, relationships and open questions. Prefer demonstrations that show actual workflows before abstract explanations. Distinguish observed behavior, author claims, AI interpretation and project proposals. Do not infer usability from a polished website or a manifesto. Preserve disagreements and unsuccessful experiments as useful evidence.
-
-## Scope
-
-This is an independent research repository, not a software implementation project or a required instruction module. The research can inform [DVA](https://github.com/KRMRGold/DVA), [SMH-Tree](https://github.com/KRMRGold/SMH-Tree), [F-2](https://github.com/KRMRGold/F-2-File-Finder), [UniAppInspector](https://github.com/KRMRGold/UniAppInspector), and [MetaModules](https://github.com/KRMRGold/MetaModules), without being owned by any of them.
-
-Contributions to the research should update the README rather than create versioned copies; Git history retains earlier revisions.
+[DVA](https://github.com/KRMRGold/DVA) · [SMH-Tree](https://github.com/KRMRGold/SMH-Tree) · [F-2](https://github.com/KRMRGold/F-2-File-Finder) · [UniAppInspector](https://github.com/KRMRGold/UniAppInspector) · [MetaModules](https://github.com/KRMRGold/MetaModules)
 
 ## License and authorship
 
