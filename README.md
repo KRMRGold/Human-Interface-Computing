@@ -6,7 +6,7 @@ A living research collection on humane, malleable, expressive, and AI-assisted c
 
 ## Purpose
 
-A living research collection about how people interact with computers, express ideas, discover functionality and shape their own tools. Many seemingly new ideas have substantial histories. The goal is to understand those histories, learn from working systems and their limitations, and discover opportunities rather than assume everything needs to be reinvented.
+A research collection about how people interact with computers, express ideas, discover functionality and shape their own tools. Many seemingly new ideas have substantial histories. The goal is to understand those histories, learn from working systems and their limitations, and discover opportunities rather than assume everything needs to be reinvented.
 
 This collection is curated and summarized with AI in collaboration with the user. It is a starting point for independent exploration, including with another AI. Original sources remain authoritative. Descriptions below are preliminary research notes, not a completed literature review; links and current availability have not all been independently checked.
 
