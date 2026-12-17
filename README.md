@@ -18,3 +18,7 @@ It surveys humane interaction, tools for thought, direct manipulation, malleable
 This is an independent research repository, not a software implementation project or a required instruction module. The research can inform [DVA](https://github.com/KRMRGold/DVA), [SMH-Tree](https://github.com/KRMRGold/SMH-Tree), [F-2](https://github.com/KRMRGold/F-2-File-Finder), [UniAppInspector](https://github.com/KRMRGold/UniAppInspector), and [MetaModules](https://github.com/KRMRGold/MetaModules), without being owned by any of them.
 
 Contributions to the research should update the canonical document rather than create versioned copies; Git history retains earlier revisions.
+
+## License and authorship
+
+This collection is curated through human-directed, AI-assisted research. The [CC BY 4.0 license](LICENSE) applies only to original contributions to the extent they are copyrightable and the relevant rights are held by the project author. Referenced third-party works retain their respective rights and licenses.
