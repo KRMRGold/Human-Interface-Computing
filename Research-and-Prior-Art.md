@@ -54,9 +54,11 @@ Research question: Does improving representations, methods and interaction enabl
 
 ## Contextual AI and discovery
 
+- [MetaModules](https://github.com/KRMRGold/MetaModules): my modular AI collaboration framework for contextual instruction discovery, user control and verification. A related project and practical exploration, not independent prior art.
+
 - [MCP](https://modelcontextprotocol.io/), skills and [IntelliSense](https://code.visualstudio.com/docs/editing/intellisense): capability and procedure discovery.
 - Mixed-initiative interaction, just-in-time learning, cognitive apprenticeship, unknown unknowns, privacy/security by design: research leads for surfacing relevant considerations without requiring users to ask.
-- [Contextual Discovery and Consideration Architecture](https://github.com/KRMRGold/Meta-Modules/blob/main/modules/contextual-discovery-and-consideration.md): project-derived proposal, not independent prior art.
+- [Contextual Discovery and Consideration Architecture](https://github.com/KRMRGold/MetaModules/blob/main/modules/contextual-discovery-and-consideration.md): project-derived proposal, not independent prior art.
 
 ## Video games as prior art for human-interface computing
 
@@ -103,4 +105,4 @@ For each reference, progressively record the original source, date, problem, cen
 
 ## Related projects
 
-[DVA](https://github.com/KRMRGold/DVA), [SMH-Tree](https://github.com/KRMRGold/SMH-Tree), [F-2](https://github.com/KRMRGold/F-2-different-windows-file-explorer) and Meta-Modules are potential consumers of this research, not its boundaries. Existing project documentation remains intact.
+[DVA](https://github.com/KRMRGold/DVA), [SMH-Tree](https://github.com/KRMRGold/SMH-Tree), [F-2](https://github.com/KRMRGold/F-2-File-Finder) and [MetaModules](https://github.com/KRMRGold/MetaModules) are potential consumers of this research, not its boundaries. Existing project documentation remains intact.
